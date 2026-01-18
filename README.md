@@ -97,3 +97,5 @@ For the full command list please view the [Docker Documentation](https://docs.do
 # 💖 Thank you
 
 You can support [discordx](https://www.npmjs.com/package/discordx) by giving it a [GitHub](https://github.com/discordx-ts/discordx) star.
+=======
+# GitStriker
